@@ -1,0 +1,26 @@
+<html>
+    <head><title>Login</title></head>
+    <body style="background-color: white; color: black;">
+        <p style="text-align: center;font-size: 80;">Digital College Elections</p>
+        <p style="text-align: center;font-size: 30;">
+                <a href="Main Page.html">Home</a> |
+                <a href="About.html">About</a> |
+                <a href="contact.html">Contact</a> |
+                <a href="login.html">Login</a>
+        </p><hr>
+        <main>
+            <p style="text-align: center;font-size: 30;">
+                Welcome, student! Please log in to cast your vote
+            </p><br>
+            
+
+            <form action="/cgi-bin/voterlogin.exe" method="post" style="text-align: center;font-size: 25;">
+                <label for="studentid">Enrollment Number</label><br>
+                <input type="text" id="studentid" name="studentid" style="width: 250;height: 25;"><br><br>
+                <label for="pass">Password</label><br>
+                <input type="password" id="pass" name="pass" style="width: 250;height: 25;"><br><br>
+                <input type="submit" value="Verify Credentials" style="width: 150;height: 50;border-radius: 50%;">
+            </form>
+        </main>
+    </body>
+</html>
