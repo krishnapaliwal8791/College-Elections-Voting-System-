@@ -5,7 +5,7 @@
 #include<fstream>
 using namespace std;
 int main(){
-   /* cout<<"Content-type:text/html\n\n";
+    cout<<"Content-type:text/html\n\n";
     const char* len_str=getenv("CONTENT_LENGTH");
     int len=len_str ? atoi(len_str) : 0;
     string data;
@@ -19,9 +19,9 @@ int main(){
     if(pos1!=string::npos && pos2!=string::npos){
         id=data.substr(pos1+10,pos2-(pos1+10));
         pass=data.substr(pos2+6);
-    }*/
+    }
 
-    string id="BTAI25O1075",pass=",KRISHNAPALIWAL";
+    // string id="BTAI25O1076",pass=",KRISHNAPATSARIYA";
     string idf,dataimported,passf;
     int no_of_candidates,lenofdata;
     ifstream fin("voterdata.txt");
@@ -30,19 +30,21 @@ int main(){
     for(int i=0;i<no_of_candidates;i++){
         getline(fin,dataimported);
         lenofdata=dataimported.length();
+        idf.clear();
+        passf.clear();
         for(int j=0;j<11;j++){
             idf+=dataimported[j];
         }
         if(idf==id){
-            for(int j=11;j<lenofdata;j++){
+            for(int j=12;j<lenofdata;j++){
                 passf+=dataimported[j];
             }
             if(pass==passf){
-                //cout<<"<meta http-equiv='refresh' content='0; url=/VotingSystemWebpage/voterelectionnumber.html'>";
-                cout<<"Passed";
+                cout<<"<meta http-equiv='refresh' content='0; url=/VotingSystemWebpage/voterelectionnumber.html'>";
+                // cout<<"Passed";
             } else{
-                // cout<<"<meta http-equiv='refresh' content='0; url=/VotingSystemWebpage/loginfailed.html'>";
-                cout<<"Failed";
+                cout<<"<meta http-equiv='refresh' content='0; url=/VotingSystemWebpage/loginfailed.html'>";
+                // cout<<"Failed";
             }
         }
         idf.clear();
