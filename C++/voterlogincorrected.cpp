@@ -21,7 +21,7 @@ int main(){
         pass=data.substr(pos2+6);
     }
 
-    // string id="BTAI25O1076",pass=",KRISHNAPATSARIYA";
+    // string id="BTAI25O1075",pass=",KRISHNAPALIWAL";
     string idf,dataimported,passf;
     int no_of_candidates,lenofdata;
     ifstream fin("voterdata.txt");
